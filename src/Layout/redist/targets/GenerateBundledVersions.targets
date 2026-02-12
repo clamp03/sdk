@@ -166,6 +166,7 @@
     <ItemGroup>
       <NetCore30RuntimePackRids Include="
         linux-arm;
+        linux-armel;
         linux-arm64;
         linux-musl-arm64;
         linux-musl-x64;
@@ -367,6 +368,7 @@
         linux-musl-arm64;
         linux-x64;
         linux-arm;
+        linux-armel;
         linux-arm64;
         " />
 
@@ -375,6 +377,7 @@
       <Net60Crossgen2SupportedRids Include="
         @(Net50Crossgen2SupportedRids);
         linux-arm;
+        linux-armel;
         linux-arm64;
         linux-musl-arm;
         linux-musl-arm64;
@@ -437,6 +440,7 @@
       <Net90ILCompilerSupportedRids Include="
         @(Net80ILCompilerSupportedRids);
         linux-arm;
+        linux-armel;
         linux-musl-arm;
         linux-loongarch64;
         linux-musl-loongarch64;
@@ -484,6 +488,7 @@
         @(Net80NativeAOTRuntimePackRids);
         linux-x64;
         linux-arm;
+        linux-armel;
         linux-arm64;
         linux-loongarch64;
         linux-bionic-arm;
